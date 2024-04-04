@@ -25,4 +25,4 @@ Welcome to the aang wiki!
 | 5 | Users links                | https://katara-7s4sq47lha-rj.a.run.app/users  |
 | 6 | Google cloud - SQL Studio  | https://console.cloud.google.com/             |
 | 7 | Laravel 11.x documentation | https://laravel.com/docs/11.x                 |
-| 7 | Bruno Collections Project  | https://github.com/fjborquez/avatar-collections                 |
+| 8 | Bruno Collections Project  | https://github.com/fjborquez/avatar-collections                 |
