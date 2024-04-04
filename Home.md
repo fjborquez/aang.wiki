@@ -15,15 +15,12 @@ Welcome to the aang wiki!
 
 **`our product`** will not be based solely on the products that go inside the refrigerator but also on those in the warehouse, Providing you with information about places where you can buy more products for the recipes, Additionally, it will have a user-friendly graphical interface to provide a better experience and at an affordable price.
 
-# Technical 
-
 # Links to resources
 |   | Description                | Link                                          |
 |---|----------------------------|-----------------------------------------------|
 | 1 | Github Board               | https://github.com/users/fjborquez/projects/5 |
-| 2 | Lean Inception and Backlog | https://miro.com/app/board/uXjVNTxXLPY=/      |
-| 3 | Meet for meetings          | https://meet.google.com/hym-wrwt-jkv          |
-| 4 | Users link                 | https://katara-7s4sq47lha-rj.a.run.app/users  |
-| 5 | Google cloud               |                                               |
-| 6 |                            |                                               |
-| 7 |                            |                                               |
+| 2 | Product discovery          | https://miro.com/app/board/uXjVNrbQOOs=/      |
+| 3 | Lean Inception and Backlog | https://miro.com/app/board/uXjVNTxXLPY=/      |
+| 4 | Meet for meetings          | https://meet.google.com/hym-wrwt-jkv          |
+| 5 | Users link                 | https://katara-7s4sq47lha-rj.a.run.app/users  |
+| 6 | Google cloud - SQL Studio  | https://console.cloud.google.com/             |
