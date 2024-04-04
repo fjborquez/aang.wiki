@@ -22,5 +22,5 @@ Welcome to the aang wiki!
 | 2 | Product discovery          | https://miro.com/app/board/uXjVNrbQOOs=/      |
 | 3 | Lean Inception and Backlog | https://miro.com/app/board/uXjVNTxXLPY=/      |
 | 4 | Meet for meetings          | https://meet.google.com/hym-wrwt-jkv          |
-| 5 | Users link                 | https://katara-7s4sq47lha-rj.a.run.app/users  |
+| 5 | Users links                | https://katara-7s4sq47lha-rj.a.run.app/users  |
 | 6 | Google cloud - SQL Studio  | https://console.cloud.google.com/             |
