@@ -7,7 +7,7 @@ Welcome to the aang wiki!
 
 **`Whose`** are not very attentive to the expiration of the ingredients they purchase
 
-**`The`** AANG product **`is a`** web application
+**`The`** AVATAR product **`is a`** web application
 
 **`That`** allows displaying the products available in the pantry to prepare different meals than usual and avoid waste by encouraging the use of foods that are close to expiration
 
