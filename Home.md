@@ -26,3 +26,4 @@ Welcome to the aang wiki!
 | 6 | Google cloud - SQL Studio  | https://console.cloud.google.com/             |
 | 7 | Laravel 11.x documentation | https://laravel.com/docs/11.x                 |
 | 8 | Bruno Collections Project  | https://github.com/fjborquez/avatar-collections                 |
+| 9 | Add new milestone          | https://github.com/fjborquez/aang/milestones/new                 |
