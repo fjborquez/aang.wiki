@@ -27,3 +27,4 @@ Welcome to the aang wiki!
 | 7 | Laravel 11.x documentation | https://laravel.com/docs/11.x                 |
 | 8 | Bruno Collections Project  | https://github.com/fjborquez/avatar-collections                 |
 | 9 | [AANG] Add new milestone          | https://github.com/fjborquez/aang/milestones/new                 |
+| 10 | [KATARA] Add new milestone          | https://github.com/fjborquez/katara/milestones/new                 |
