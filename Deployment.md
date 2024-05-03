@@ -1,4 +1,8 @@
 # Diagram
+## Version 2
+![cloud-diagram drawio](https://github.com/fjborquez/aang/assets/39710634/6e26841a-bfd3-4df3-96a5-e048c5181f79)
+
+## Version 1
 ![diagram](https://github.com/fjborquez/aang/assets/39710634/4a77cab7-dd20-4cea-bb96-92f403dec85d)
 
 
