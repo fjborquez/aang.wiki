@@ -21,7 +21,7 @@ We can track key performance indicators (KPIs), and analyze customer behavior. V
 ## 3. How can we build a strategy to maximize the value extracted from data?
 
 **To build a strategy:**
-* Start by defining your goals and determining which metrics are most important. [click here](https://docs.google.com/presentation/d/1oWnHOix_AFodaz0T96g-DyI9U8YhaAI6bUnuRoB9zjQ/edit#slide=id.g3059bcf5af1_0_503)._
+* Start by defining your goals and determining which metrics are most important. [click here](https://docs.google.com/presentation/d/1oWnHOix_AFodaz0T96g-DyI9U8YhaAI6bUnuRoB9zjQ/edit#slide=id.g3059bcf5af1_0_503).
 * Develop a plan for regular data collection and analysis, and choose the appropriate tools (like GA4, Mixpanel, and Apache Superset) accordingly.
 * Foster a data-driven culture by encouraging team collaboration and integrating insights into the product development lifecycle.
 
