@@ -17,7 +17,7 @@ Ticket: [Katara #90](https://github.com/users/fjborquez/projects/5/views/1?pane=
 | **Feature**                | **Google Analytics 4**                           | **Mixpanel**                                   |
 |------------------------|----------------------------------------------|--------------------------------------------|
 | **Type of Analysis**       | Web analytics and user behavior tracking     | Product analytics and user interaction tracking |
-| **Main Use **              | Measure web traffic and user engagement       | Analyze user actions and feature usage     |
+| **Main Use**              | Measure web traffic and user engagement       | Analyze user actions and feature usage     |
 | **Integration**            | Easy integration with various web platforms   | Integrates with web and mobile apps        |
 | **Focus**                  | User acquisition and behavior analysis        | User engagement and retention               |
 | **Complement**             | Complements marketing and SEO efforts         | Enhances product development and iteration  |
